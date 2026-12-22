@@ -16,6 +16,13 @@ thumb: /assets/events/technology-ensemble-scores-for-the-masses-2026/1-thumb.jpg
 
 At the end of the Fall 2026 semester, the [Technology Ensemble](/courses/technology-ensemble/) presented six new experimental scores, all composed by members of the ensemble.
 
+<div class="gallery">
+  <img src="/assets/events/technology-ensemble-scores-for-the-masses-2026/2.jpg" alt="" />
+  <img src="/assets/events/technology-ensemble-scores-for-the-masses-2026/3.jpg" alt="" />
+  <img src="/assets/events/technology-ensemble-scores-for-the-masses-2026/4.jpg" alt="Soundcheck." />
+  <img src="/assets/events/technology-ensemble-scores-for-the-masses-2026/5.jpg" alt="The CTR atrium from above." />
+</div>
+
 ## Program
 
 1. **SHAPE**: Jun Woo Beck, Xavier Alexander Bennett, Eun Ji Oh, Hongkoo Yeo
