@@ -14,7 +14,8 @@ thumb: /assets/events/berlin-2cubes-2024/1-thumb.jpg
 
 ![](/assets/events/berlin-2cubes-2024/1.jpg)
 
-L42i presented two projects exploring augmented reality as a connection between musicians, sound, space, and audience. In 2CUBES, Hyunkyung Shin and Henrik von Coler used ARCube interfaces with double bass and modular synthesizer to shape an immersive performance. Orlando Kenny also presented immersing, a mobile AR installation that invited audience members to influence an immersive soundscape with their smartphones.
+- **2CUBES**: Hyunkyung Shin and Henrik von Coler, ARCube interfaces with double bass and modular synthesizer
+- **immersing**: Orlando Kenny, mobile AR installation played by the audience on their smartphones
 
 <div class="gallery">
   <img src="/assets/events/berlin-2cubes-2024/2.jpg" alt="" />

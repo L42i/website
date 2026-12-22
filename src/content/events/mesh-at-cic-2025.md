@@ -14,7 +14,7 @@ thumb: /assets/events/mesh-at-cic-2025/1-thumb.jpg
 
 ![](/assets/events/mesh-at-cic-2025/1.jpg)
 
-L42i students Orlando Kenny and Henry Windish presented MËSH as an interactive installation and concert at CIC 2025 in Kuala Lumpur. The event included a performance of Henrik von Coler’s composition DISCOUNT by local musicians and demonstrated the lab’s approach to portable, participatory spatial-music systems.
+Orlando Kenny and Henry Windish presented MËSH at CIC 2025, including Henrik von Coler’s DISCOUNT played by local musicians.
 
 <div class="gallery">
   <img src="/assets/events/mesh-at-cic-2025/2.jpg" alt="" />

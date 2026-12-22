@@ -79,7 +79,7 @@ BIKES is a collaboration with Atlanta-based bike manufacturer [Edison](https://e
   <img src="/assets/projects/bikes/bike_box.jpg" alt="The wooden box that holds all the technology" />
 </div>
 
-The Raspberry Pi with touch screen is mounted in the front, allowing the rider to interact with the system while driving. The wooden box accomodates all the technology the bike needs. Click an image to enlarge it.
+The Raspberry Pi with touch screen is mounted in the front, allowing the rider to interact with the system while driving. The wooden box accomodates all the technology the bike needs.
 </details>
 
 <details>
