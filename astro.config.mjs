@@ -12,5 +12,6 @@ export default defineConfig({
     '/3d-contest/24-25': '/ga3d/24-25',
     '/3d-contest/25-26': '/ga3d/25-26',
     '/3d-contest/26-27': '/ga3d/26-27',
+    '/events/technology-ensemble-scores-for-the-masses-2026': '/events/scores-for-the-masses-2026',
   },
 });
