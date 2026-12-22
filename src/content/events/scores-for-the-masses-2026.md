@@ -2,25 +2,22 @@
 title: "Technology Ensemble: Scores for the Masses"
 date: 2026-11-19
 dateLabel: "November 19, 2026"
-summary: "CTR, Georgia Tech · Concert of experimental scores composed by the Technology Ensemble"
+summary: "CTR, Georgia Tech · Technology Ensemble concert"
 img: /assets/events/scores-for-the-masses-2026/1.jpg
 thumb: /assets/events/scores-for-the-masses-2026/1-thumb.jpg
 ---
 
 # Technology Ensemble: Scores for the Masses
 
-**November 19, 2026** · CTR, Georgia Tech
-*Concert*
+**November 19, 2026** · CTR, Georgia Tech · [Technology Ensemble](/courses/technology-ensemble/)
 
 ![](/assets/events/scores-for-the-masses-2026/1.jpg)
-
-At the end of the Fall 2026 semester, the [Technology Ensemble](/courses/technology-ensemble/) presented six new experimental scores, all composed by members of the ensemble.
 
 <div class="gallery">
   <img src="/assets/events/scores-for-the-masses-2026/2.jpg" alt="" />
   <img src="/assets/events/scores-for-the-masses-2026/3.jpg" alt="" />
-  <img src="/assets/events/scores-for-the-masses-2026/4.jpg" alt="Soundcheck." />
-  <img src="/assets/events/scores-for-the-masses-2026/5.jpg" alt="The CTR atrium from above." />
+  <img src="/assets/events/scores-for-the-masses-2026/4.jpg" alt="" />
+  <img src="/assets/events/scores-for-the-masses-2026/5.jpg" alt="" />
 </div>
 
 ## Program
