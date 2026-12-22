@@ -200,6 +200,8 @@ export async function getStaticPaths() {
         link: e.fileInstance.frontmatter?.link ?? null,
         hasPage: e.hasPage,
         summary: e.fileInstance.frontmatter?.summary ?? null,
+        // Events with a YouTube embed or <video> get a "Video" marker in the log.
+        video: /youtube\.com\/embed|<video/i.test(String(rawFiles[e.filePath] ?? '')),
       }))
       .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
 
@@ -348,6 +350,7 @@ if (type === 'content' && pubs.length > 0 && !useSidebar && !useDrawer) {
   ) : (
     <BaseLayout title={isEvents ? 'Events' : categoryTitle} variant="wide">
       <h1 class="category-title">{categoryTitle}</h1>
+      {isEvents && <p class="event-intro">Concerts, installations, workshops and talks. Open an event for photos and videos; <span class="event-video">&#9654; Video</span> marks the ones with recordings.</p>}
 
       {isEvents ? (
         <>
@@ -356,7 +359,7 @@ if (type === 'content' && pubs.length > 0 && !useSidebar && !useDrawer) {
               <h2 class="event-heading">Upcoming</h2>
               <ul class="event-log">
                 {upcomingEvents.map((e) => (
-                  <li class:list={{ 'has-thumb': !!e.img }}><time>{eventLabel(e)}</time><div><a href={eventHref(e) ?? undefined} target={e.link ? '_blank' : undefined} rel={e.link ? 'noopener' : undefined} class:list={{ 'is-plain': !eventHref(e) }}>{e.title}</a>{e.summary && <span class="event-summary">{e.summary}</span>}</div>{e.img && <img class="event-thumb" src={e.img} alt="" loading="lazy" decoding="async" />}</li>
+                  <li class:list={{ 'has-thumb': !!e.img }}><time>{eventLabel(e)}</time><div><a href={eventHref(e) ?? undefined} target={e.link ? '_blank' : undefined} rel={e.link ? 'noopener' : undefined} class:list={{ 'is-plain': !eventHref(e) }}>{e.title}</a>{e.video && <span class="event-video">&#9654; Video</span>}{e.summary && <span class="event-summary">{e.summary}</span>}</div>{e.img && <img class="event-thumb" src={e.img} alt="" loading="lazy" decoding="async" />}</li>
                 ))}
               </ul>
             </section>
@@ -369,7 +372,7 @@ if (type === 'content' && pubs.length > 0 && !useSidebar && !useDrawer) {
                   <h3 class="event-year">{y}</h3>
                   <ul class="event-log">
                     {pastEvents.filter((e) => (e.date ?? '').slice(0, 4) === y).map((e) => (
-                      <li class:list={{ 'has-thumb': !!e.img }}><time>{eventLabel(e)}</time><div><a href={eventHref(e) ?? undefined} class:list={{ 'is-plain': !eventHref(e) }}>{e.title}</a>{e.summary && <span class="event-summary">{e.summary}</span>}</div>{e.img && <img class="event-thumb" src={e.img} alt="" loading="lazy" decoding="async" />}</li>
+                      <li class:list={{ 'has-thumb': !!e.img }}><time>{eventLabel(e)}</time><div><a href={eventHref(e) ?? undefined} class:list={{ 'is-plain': !eventHref(e) }}>{e.title}</a>{e.video && <span class="event-video">&#9654; Video</span>}{e.summary && <span class="event-summary">{e.summary}</span>}</div>{e.img && <img class="event-thumb" src={e.img} alt="" loading="lazy" decoding="async" />}</li>
                     ))}
                   </ul>
                 </>
@@ -425,6 +428,9 @@ if (type === 'content' && pubs.length > 0 && !useSidebar && !useDrawer) {
   .event-log a:hover { text-decoration: underline; }
   .event-log a.is-plain { cursor: default; }
   .event-log a.is-plain:hover { text-decoration: none; }
+  .event-intro { color: #6b7280; font-size: 1rem; line-height: 1.5; margin: 0.25rem 0 0; max-width: 42rem; }
+  .event-video { display: inline-block; margin-left: 0.5rem; padding: 0.05rem 0.4rem; border-radius: 4px; background: #111; color: #fff; font-family: var(--font-mono); font-size: 0.7rem; font-weight: 700; vertical-align: 0.15em; white-space: nowrap; }
+  .event-intro .event-video { margin-left: 0; }
   .event-summary { display: block; margin-top: 0.3rem; color: #6b7280; font-size: 0.95rem; line-height: 1.5; font-weight: 400; }
   .event-log li.has-thumb { grid-template-columns: 12rem 1fr 8rem; }
   .event-thumb { grid-column: 3; grid-row: 1; width: 8rem; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; }
