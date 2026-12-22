@@ -2,7 +2,7 @@
 // "Events" list at the bottom of a project page. Fed by the project's
 // `events:` frontmatter (a list of file names in src/content/events/, without
 // the .md). Newest first. Events with no page of their own are left out.
-interface Item { url: string; title: string; date: string | null; dateLabel: string | null }
+interface Item { url: string; title: string; date: string | null; dateLabel: string | null; video?: boolean }
 interface Props { events?: Item[] }
 const { events = [] } = Astro.props;
 ---
@@ -14,7 +14,7 @@ const { events = [] } = Astro.props;
       {events.map((e) => (
         <li>
           <time>{e.dateLabel ?? e.date}</time>
-          <a href={`/${e.url}`}>{e.title}</a>
+          <span><a href={`/${e.url}`}>{e.title}</a>{e.video && <span class="video">&#9654; Video</span>}</span>
         </li>
       ))}
     </ul>
@@ -35,5 +35,6 @@ const { events = [] } = Astro.props;
   time { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted-color); padding-top: 0.2rem; }
   a { color: inherit; text-decoration: none; font-family: var(--font-mono); font-weight: 700; font-size: 0.95rem; line-height: 1.35; }
   a:hover { text-decoration: underline; }
+  .video { display: inline-block; margin-left: 0.5rem; padding: 0.05rem 0.4rem; border-radius: 4px; background: #111; color: #fff; font-family: var(--font-mono); font-size: 0.7rem; font-weight: 700; vertical-align: 0.15em; white-space: nowrap; }
   @media (max-width: 600px) { li { grid-template-columns: 1fr; row-gap: 0.1rem; } }
 </style>

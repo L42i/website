@@ -1,6 +1,8 @@
 ---
 order: 1
 description: Interpret and compose experimental scores.
+events:
+  - scores-for-the-masses-2026
 ---
 # Fall 2026: Technology Ensemble
 

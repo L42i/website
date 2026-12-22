@@ -246,6 +246,7 @@ export async function getStaticPaths() {
           title: deriveTitle(e.fileInstance, e.slug),
           date: fm.date ? new Date(fm.date).toISOString().slice(0, 10) : null,
           dateLabel: fm.dateLabel ?? null,
+          video: /youtube\.com\/embed|<video/i.test(String(rawFiles[e.filePath] ?? '')),
         };
       })
       .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
