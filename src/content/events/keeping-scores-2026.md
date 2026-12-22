@@ -14,7 +14,10 @@ thumb: /assets/events/keeping-scores-2026/1-thumb.jpg
 
 ![](/assets/events/keeping-scores-2026/1.jpg)
 
-L42i and Georgia Tech School of Music musicians presented Keeping Score(s), a performance-installation centered on experimental scores and participatory listening. The program combined the score-printing concept Timbres with Ensonification, a browser-based interface for data-driven sonification scores. The event was designed as an extended public format with repeated ensemble sets, playback, and audience participation across the evening.
+Performance-installation by L42i and Georgia Tech School of Music musicians, with repeated ensemble sets through the evening:
+
+- **Timbres**: printed scores
+- **Ensonification**: browser-based sonification scores
 
 <div class="gallery">
   <img src="/assets/events/keeping-scores-2026/2.jpg" alt="" />

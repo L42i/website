@@ -15,4 +15,4 @@ thumb: /assets/events/bikes-urop-symposium-2025/1-thumb.jpg
 ![](/assets/events/bikes-urop-symposium-2025/1.jpg)
 *Buzz, Georgia Tech's mascot, trying out BIKES.*
 
-Undergraduate students presented a BIKES poster and demonstrated a working bicycle at Georgia Tech’s Undergraduate Research Spring Symposium. Visitors interacted with the touchscreen interface and the resulting sound, providing an early public test of the system before the four-bike mobile deployment. The demonstration followed the team’s poster session in the Exhibition Hall.
+Undergraduate students presented a BIKES poster and a working bike that visitors played via the touchscreen.

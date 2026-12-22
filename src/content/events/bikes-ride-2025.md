@@ -14,4 +14,4 @@ thumb: /assets/events/bikes-ride-2025/1-thumb.jpg
 
 ![](/assets/events/bikes-ride-2025/1.jpg)
 
-L42i presented a public BIKES program beginning with a talk and discussion at Underground Atlanta, followed by a group ride through Downtown and Midtown. The route connected bridges, underpasses, tunnels, public artworks, and parks as changing acoustic environments for the four-bike networked sound system. The event was organized with community cycling partners and was listed as part of Biketober.
+Talk at Underground Atlanta, then a group ride with the four BIKES through Downtown and Midtown: bridges, underpasses, tunnels, public art and parks. With community cycling partners, part of Biketober.

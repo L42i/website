@@ -14,7 +14,7 @@ thumb: /assets/events/mesh-at-the-goat-farm-2024/1-thumb.jpg
 
 ![](/assets/events/mesh-at-the-goat-farm-2024/1.jpg)
 
-L42i presented MËSH as an experimental network concert at The Goat Farm. The event was led by Henrik von Coler with 22 Georgia Tech School of Music students and used a distributed network of electronic and electroacoustic performers to create a spatialized musical experience. The setup combined networked access points, local loudspeakers, multi-channel rendering, audience interaction, and projection within the venue.
+Network concert with 22 Georgia Tech School of Music students, led by Henrik von Coler: networked access points, local loudspeakers, multichannel rendering, audience interaction and projection.
 
 <center>
     <iframe width="672" height="378" src="https://www.youtube.com/embed/z1KnUYmNNnI" title="MËSH" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

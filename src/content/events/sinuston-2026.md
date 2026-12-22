@@ -11,5 +11,7 @@ summary: "Oct 30, 8 PM: Patchwork, live-diffusion concert with works by Keene Ch
 
 **October 29 – November 1, 2026, Magdeburg**
 
-Lab members take part in [SinusTon](https://sinuston.de/programm), the Magdeburg Days of Electroacoustic Music:
-*Patchwork* with works by Keene Cheung (October 30), and the *Ensonification* workshop and concert led by Tristan Peng (October 31).
+[SinusTon](https://sinuston.de/programm), Magdeburg Days of Electroacoustic Music:
+
+- **October 30**: *Patchwork*, works by Keene Cheung
+- **October 31**: *Ensonification* workshop and concert, Tristan Peng
